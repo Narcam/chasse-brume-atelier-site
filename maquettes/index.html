@@ -1,0 +1,47 @@
+<!doctype html>
+<!--
+  Maquette cliquable P0 — L'Atelier du Chasse-Brume
+  Rôle : prototype visuel et ergonomique (aucune connexion Drive/Gemini, données fictives "exemple").
+  Prérequis : un navigateur récent. Les polices Google Fonts se chargent si Internet est disponible.
+  Exécution : ouvrir maquettes/index.html dans le navigateur (double-clic). Vues directes : #carte, #timeline, #chapitre, #scene, #tableau
+-->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L'Atelier du Chasse-Brume — Maquette P0</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand" data-action="go" data-view="carte">
+      <svg viewBox="0 0 32 32" class="brand-ico" aria-hidden="true"><path d="M5 22h22l-3 5H8z" /><path d="M16 4v16M16 5l8 12h-8M16 8l-6 9h6" /></svg>
+      <div><span class="brand-t">L'Atelier</span><span class="brand-s">du Chasse-Brume</span></div>
+    </div>
+    <nav class="tabs" aria-label="Vues principales">
+      <button class="tab" data-action="go" data-view="carte"><i data-ico="map"></i>Carte</button>
+      <button class="tab" data-action="go" data-view="timeline"><i data-ico="timeline"></i>Timeline</button>
+      <button class="tab" data-action="go" data-view="tableau"><i data-ico="board"></i>Tableau blanc</button>
+    </nav>
+    <div class="top-right">
+      <button class="cmdk" data-action="palette"><i data-ico="search"></i><span>Rechercher ou créer…</span><kbd>Ctrl K</kbd></button>
+      <span class="save" id="save" title="Sauvegarde automatique sur le Drive"><i data-ico="check"></i><span>Sauvegardé</span></span>
+      <button class="btn-ghost" data-action="bible" id="bibleBtn" title="Panneau Bible (B)"><i data-ico="book"></i>Bible</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <main id="main" tabindex="-1"></main>
+    <aside class="bible-pane" id="bible" aria-label="Bible (lecture seule)"></aside>
+  </div>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
