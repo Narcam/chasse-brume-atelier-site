@@ -4,7 +4,7 @@ REM sync_code.bat - Synchronisation manuelle du code (hors autosync.bat)
 REM Role       : Commite les modifications locales et pousse la branche courante
 REM              (dev ou validation) vers GitHub. Refuse le push auto sur master.
 REM Prerequis  : Depot Git initialise, remote "origin" configure.
-REM Execution  : Double-clic ou "cmd.exe /c sync_code.bat" depuis D:\Atelier_Chasse_Brume
+REM Execution  : Double-clic ou "cmd.exe /c sync_code.bat" depuis D:\Antigravity\Atelier_Chasse_Brume
 REM ============================================================================
 setlocal enabledelayedexpansion
 cd /d "%~dp0"
