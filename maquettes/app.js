@@ -519,14 +519,14 @@ function closeOverlay(){ const ov = $('#overlay'); ov.hidden = true; ov.innerHTM
 function openExport(){
   const c = chap(S.ch), idx = CH.indexOf(c) + 1, n = String(idx).padStart(2, '0'), done = (S.tasks[c.id] || new Set()).size;
   const ov = $('#overlay'); ov.hidden = false;
-  const prompt = `@ag-video-orchestrator Lance un nouveau projet à partir du brief\n« Atelier_Chasse_Brume_Donnees/exports/brief_chapitre_${n}.md ».\nAvant l'Étape 0, challenge-moi : cohérence avec la Bible et les chapitres précédents,\nrythme, faisabilité Flow (paliers, plans face caméra), éléments hors Bible\nà faire valider (${c.el.filter(e => EL[e].src === 'atelier').length}), et risques budgétaires.`;
+  const prompt = `@ag-video-orchestrator Lance un nouveau projet à partir du brief\n« Atelier_Chasse_Brume_site_Donnees/exports/brief_chapitre_${n}.md ».\nAvant l'Étape 0, challenge-moi : cohérence avec la Bible et les chapitres précédents,\nrythme, faisabilité Flow (paliers, plans face caméra), éléments hors Bible\nà faire valider (${c.el.filter(e => EL[e].src === 'atelier').length}), et risques budgétaires.`;
   ov.innerHTML = `<div class="modal wide" role="dialog" aria-label="Exporter vers la vidéo"><div class="modal-h"><h3>${ico('export')} Exporter « ${c.titre} » vers la vidéo</h3><button class="icon-btn" data-action="close">${ico('x')}</button></div>
   <div class="modal-b">
     <div><div class="group-l">Pré-contrôle</div>
       <div class="${done === TASKS_DEF.length ? 'check-ok' : 'check-warn'}">${done === TASKS_DEF.length ? '✓' : '⚠'} Check-list : ${done}/${TASKS_DEF.length} tâches</div>
       <div class="check-ok">✓ ${c.scenes.length} scènes · ${c.el.filter(e => EL[e].t === 'perso').length} personnages · escale définie</div>
       <div class="check-warn">⚠ ${c.el.filter(e => EL[e].src === 'atelier').length} élément(s) hors Bible à faire valider</div></div>
-    <div><div class="group-l">Fichiers écrits sur le Drive</div><pre class="code">Atelier_Chasse_Brume_Donnees/exports/brief_chapitre_${n}.md\nAtelier_Chasse_Brume_Donnees/exports/chapitre_${n}.json</pre></div>
+    <div><div class="group-l">Fichiers écrits sur le Drive</div><pre class="code">Atelier_Chasse_Brume_site_Donnees/exports/brief_chapitre_${n}.md\nAtelier_Chasse_Brume_site_Donnees/exports/chapitre_${n}.json</pre></div>
     <div><div class="group-l">Prompt à coller dans Antigravity</div><pre class="code" id="prompt">${escHTML(prompt)}</pre></div>
     <div class="row" style="justify-content:flex-end"><button class="btn sec" data-action="close">Annuler</button><button class="btn" data-action="copyPrompt">${ico('copy')} Écrire le brief & copier le prompt</button></div>
   </div></div>`;

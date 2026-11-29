@@ -4,7 +4,7 @@ Prototype **visuel et ergonomique** cliquable. Il ne se connecte ni au Drive ni 
 
 ## Ouvrir
 Double-cliquez sur `index.html`, ou collez dans votre navigateur :
-`file:///D:/Antigravity/Atelier_Chasse_Brume/maquettes/index.html`
+`file:///D:/Antigravity/Atelier_Chasse_Brume_site/maquettes/index.html`
 
 Vues directes : `#carte` · `#timeline` · `#chapitre` · `#scene` · `#tableau`. Ajoutez `?bible` pour ouvrir le panneau Bible (ex. `#chapitre?bible`).
 
